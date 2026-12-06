@@ -1,0 +1,37 @@
+{
+  "category.nopush": "NoPush Optimizer",
+  "key.nopush.open_gui": "Open NoPush menu",
+  "key.nopush.toggle": "Toggle NoPush",
+  "key.nopush.cycle_mode": "Switch block mode",
+
+  "gui.nopush.title": "NoPush Optimizer",
+  "gui.nopush.subtitle": "Menu: %s  •  v%s",
+  "gui.nopush.keybinds": "Key binds…",
+  "gui.nopush.status.on": "ACTIVE",
+  "gui.nopush.status.off": "DISABLED",
+  "gui.nopush.status.phase": "PHASE",
+
+  "gui.nopush.enabled": "Module enabled",
+  "gui.nopush.enabled.desc": "Master switch for the whole mod",
+  "gui.nopush.mode": "Block push-out",
+  "gui.nopush.mode.desc": "When you won't be pushed out of blocks",
+  "gui.nopush.mode.pearl_only": "After pearl",
+  "gui.nopush.mode.always": "Always",
+  "gui.nopush.phase_time": "Pearl protection",
+  "gui.nopush.phase_time.desc": "∞ = until you walk out yourself",
+  "gui.nopush.entity_push": "No entity push",
+  "gui.nopush.entity_push.desc": "Players and mobs can't shove you",
+  "gui.nopush.fluid_push": "No water push",
+  "gui.nopush.fluid_push.desc": "Water and lava currents ignore you",
+  "gui.nopush.hud": "HUD",
+  "gui.nopush.hud.desc": "Status card in the top-left corner",
+  "gui.nopush.notifications": "Notifications",
+  "gui.nopush.notifications.desc": "Sound + action bar message",
+
+  "message.nopush.enabled": "NoPush enabled",
+  "message.nopush.disabled": "NoPush disabled",
+  "message.nopush.mode": "Block mode: %s",
+  "message.nopush.phase": "» Pearl phase — you won't be pushed out",
+
+  "modmenu.descriptionTranslation.nopush": "Pearl into blocks and stay inside them without being pushed out. Also: no entity/water push, HUD and a custom menu."
+}

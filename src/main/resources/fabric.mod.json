@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "nopush",
+  "version": "${version}",
+  "name": "NoPush Optimizer",
+  "description": "Rzucasz perłę w bloki i wchodzisz w nie bez wypychania. Do tego brak odpychania od graczy/mobów i wody, HUD oraz własne GUI.",
+  "authors": ["Lizqk054319"],
+  "contact": {
+    "sources": "https://github.com/Lizqk054319/Nopush",
+    "issues": "https://github.com/Lizqk054319/Nopush/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/nopush/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.nopush.optimizer.NoPushOptimizer"],
+    "modmenu": ["com.nopush.optimizer.compat.ModMenuIntegration"]
+  },
+  "mixins": ["nopush.mixins.json"],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "category.nopush": "NoPush Optimizer",
+  "key.nopush.open_gui": "Otwórz menu NoPush",
+  "key.nopush.toggle": "Włącz/wyłącz NoPush",
+  "key.nopush.cycle_mode": "Zmień tryb bloków",
+
+  "gui.nopush.title": "NoPush Optimizer",
+  "gui.nopush.subtitle": "Menu: %s  •  v%s",
+  "gui.nopush.keybinds": "Klawisze…",
+  "gui.nopush.status.on": "AKTYWNY",
+  "gui.nopush.status.off": "WYŁĄCZONY",
+  "gui.nopush.status.phase": "PHASE",
+
+  "gui.nopush.enabled": "Moduł włączony",
+  "gui.nopush.enabled.desc": "Główny włącznik całego moda",
+  "gui.nopush.mode": "Wypychanie z bloków",
+  "gui.nopush.mode.desc": "Kiedy blok cię NIE wypycha",
+  "gui.nopush.mode.pearl_only": "Po perle",
+  "gui.nopush.mode.always": "Zawsze",
+  "gui.nopush.phase_time": "Ochrona po perle",
+  "gui.nopush.phase_time.desc": "∞ = dopóki sam nie wyjdziesz",
+  "gui.nopush.entity_push": "Brak odpychania",
+  "gui.nopush.entity_push.desc": "Gracze i moby cię nie przesuwają",
+  "gui.nopush.fluid_push": "Brak prądu wody",
+  "gui.nopush.fluid_push.desc": "Woda i lawa cię nie spychają",
+  "gui.nopush.hud": "HUD",
+  "gui.nopush.hud.desc": "Karta statusu w lewym górnym rogu",
+  "gui.nopush.notifications": "Powiadomienia",
+  "gui.nopush.notifications.desc": "Dźwięk + komunikat nad paskiem",
+
+  "message.nopush.enabled": "NoPush włączony",
+  "message.nopush.disabled": "NoPush wyłączony",
+  "message.nopush.mode": "Tryb bloków: %s",
+  "message.nopush.phase": "» Perła w bloku — nic cię nie wypchnie",
+
+  "modmenu.descriptionTranslation.nopush": "Rzucasz perłę w bloki i zostajesz w nich bez wypychania. Do tego brak odpychania od graczy/mobów i wody, HUD i własne menu."
+}
