@@ -34,6 +34,13 @@ jobs:
           chmod +x ./gradlew
           ./gradlew build --stacktrace --no-daemon
 
+      - name: Inspect jar
+        run: |
+          JAR=$(ls build/libs/nopush-optimizer-*.jar | grep -v sources)
+          unzip -l "$JAR"
+          echo "---- refmap ----"
+          unzip -p "$JAR" '*refmap.json'
+
       - name: Upload jar
         uses: actions/upload-artifact@v4
         with:

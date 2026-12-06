@@ -1,12 +1,14 @@
 package com.nopush.optimizer.hud;
 
+import com.nopush.optimizer.NoPushOptimizer;
 import com.nopush.optimizer.config.ConfigManager;
 import com.nopush.optimizer.config.NoPushConfig;
 import com.nopush.optimizer.config.PushMode;
 import com.nopush.optimizer.feature.PhaseController;
 import com.nopush.optimizer.gui.RenderUtil;
 import com.nopush.optimizer.gui.Theme;
-import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
+import net.fabricmc.fabric.api.client.rendering.v1.HudLayerRegistrationCallback;
+import net.fabricmc.fabric.api.client.rendering.v1.IdentifiedLayer;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.gui.DrawContext;
@@ -15,11 +17,13 @@ import net.minecraft.client.render.RenderTickCounter;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
 import net.minecraft.text.Text;
+import net.minecraft.util.Identifier;
 import net.minecraft.util.Util;
 
 /** Compact status card: module state, mode, active pearl phase and pearl cooldown. */
 public final class NoPushHud {
 
+    private static final Identifier LAYER_ID = Identifier.of(NoPushOptimizer.MOD_ID, "status");
     private static final ItemStack PEARL = new ItemStack(Items.ENDER_PEARL);
     private static final int X = 4;
     private static final int Y = 4;
@@ -29,7 +33,8 @@ public final class NoPushHud {
     }
 
     public static void register() {
-        HudRenderCallback.EVENT.register(NoPushHud::render);
+        HudLayerRegistrationCallback.EVENT.register(drawer ->
+                drawer.addLayer(IdentifiedLayer.of(LAYER_ID, NoPushHud::render)));
     }
 
     private static void render(DrawContext ctx, RenderTickCounter tickCounter) {
